@@ -1,8 +1,4 @@
 .env
-node_modules
-uploads
-implementation_plan 2
-walkthrough.md.resolved
-implementation_plan.md.resolved
+node_modules/
+uploads/
 construction.jpg
-implementation_plan3    
